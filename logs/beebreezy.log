@@ -1,0 +1,1076 @@
+{"ts": "2026-12-16T20:17:38.963136+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-16T20:17:40.605209+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-16T20:17:40.615100+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-16T20:17:40.638741+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-16T20:17:41.635996+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.9s since reading)"}
+{"ts": "2026-12-16T20:17:43.407025+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T20:17:43.418883+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-16T20:18:43.887992+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "PURIFY: robot stopped (fan 100% requested; fan control not wired yet)"}
+{"ts": "2026-12-16T20:18:43.888635+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 28ZLCiHeU3jFD2zhz5tq -> done", "message": "manual purify (fan=100)"}
+{"ts": "2026-12-16T20:18:44.852316+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "PURIFY detected; dispatching AI job (ts=1797452324, manual=True)"}
+{"ts": "2026-12-16T20:18:46.613280+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T20:18:47.402173+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797452324.jpg"}
+{"ts": "2026-12-16T20:18:50.045004+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T20:18:50.077933+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797452324", "source": "api", "blurry": true}
+{"ts": "2026-12-16T20:18:53.778722+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command CFgcEE05hmXo4Sii27g1 -> done", "message": "stopped"}
+{"ts": "2026-12-16T20:36:00.714063+00:00", "level": "INFO", "logger": "__main__", "msg": "Received signal 15; shutting down"}
+{"ts": "2026-12-16T20:36:00.715234+00:00", "level": "INFO", "logger": "__main__", "msg": "Stopping components"}
+Background thread did not exit.
+Background thread did not exit.
+{"ts": "2026-12-16T20:36:02.728940+00:00", "level": "INFO", "logger": "__main__", "msg": "Shutdown complete"}
+{"ts": "2026-12-16T20:36:17.019885+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-16T20:36:18.539765+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-16T20:36:18.551724+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-16T20:36:18.570112+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-16T20:36:19.558703+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.9s since reading)"}
+{"ts": "2026-12-16T20:36:21.413970+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T20:36:21.424939+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-16T20:36:49.425452+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JCbBXhf3rJ1YlGq4wV65 -> done", "message": "fan = 60"}
+{"ts": "2026-12-16T20:36:51.399659+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9GvFFzzyI6N5uwHRIINt -> rejected", "message": "level must be a number 0-100, got 150"}
+{"ts": "2026-12-16T20:36:53.474177+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command G0zeM6Fbd8hLCc7NFDI2 -> done", "message": "speed = fast"}
+{"ts": "2026-12-16T20:36:55.546921+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "auto-purify enabled=False pm25>=40.0"}
+{"ts": "2026-12-16T20:36:55.547238+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XMRCkzomXv7I9b5PvOvT -> done", "message": "auto_purify = {'enabled': False, 'pm25': 40.0}"}
+{"ts": "2026-12-16T20:36:57.643894+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vgSt1rL9TZW5t5HUl5Ms -> done", "message": "learn_floor = True"}
+{"ts": "2026-12-16T20:36:59.701698+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 3CJivEF9ceVEenmggfYR -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T20:37:01.452996+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T20:37:02.186340+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797453419.jpg"}
+{"ts": "2026-12-16T20:37:06.688882+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T20:37:06.717799+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797453419", "source": "api", "blurry": true}
+{"ts": "2026-12-16T20:37:07.903901+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gVqruuxyTrsS8UDi8kr6 -> done", "message": "stopped"}
+{"ts": "2026-12-16T20:37:09.965979+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "auto-purify enabled=True pm25>=25.0"}
+{"ts": "2026-12-16T20:37:09.966336+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command uSQOSgp83afyKyP2zGTD -> done", "message": "auto_purify = {'enabled': True, 'pm25': 25.0}"}
+{"ts": "2026-12-16T20:37:12.031651+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tAxoPCZIq5tsDOXJpPcF -> done", "message": "speed = normal"}
+{"ts": "2026-12-16T20:50:00.911655+00:00", "level": "INFO", "logger": "__main__", "msg": "Received signal 15; shutting down"}
+{"ts": "2026-12-16T20:50:00.912434+00:00", "level": "INFO", "logger": "__main__", "msg": "Stopping components"}
+Background thread did not exit.
+Background thread did not exit.
+{"ts": "2026-12-16T20:50:02.925034+00:00", "level": "INFO", "logger": "__main__", "msg": "Shutdown complete"}
+{"ts": "2026-12-16T20:50:03.379107+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-16T20:50:04.976549+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-16T20:50:04.978213+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-16T20:50:05.001814+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-16T20:50:06.000513+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.9s since reading)"}
+{"ts": "2026-12-16T20:50:07.724834+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T20:50:07.733147+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-16T20:58:30.507657+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AvRY8y8895Yee5p1x3gk -> done", "message": "speed = slow"}
+{"ts": "2026-12-16T21:10:03.533963+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command f2qgZ1enxAdzLAplzZaj -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T21:10:04.106961+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5o6JfUkS2pWhaiX20Mg0 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T21:10:04.638014+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command LfhPy1gwhy3rxMP1Vgxh -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T21:10:05.138110+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command WSTkLdtjSYWrhTXV0qgf -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T21:10:06.147320+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T21:10:49.364899+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command cdGWl1D0T0VGK94oaKFy -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T21:10:50.388204+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T21:11:06.491223+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command KMsOSfzOzThLiH56kwVq -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T21:11:07.609073+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T21:11:24.032890+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 8BZXUB98iaxvqWPyYv8D -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T21:11:24.570731+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 8DOrj8sB8PU2rcPhIH6M -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T21:11:25.641701+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T21:42:11.230445+00:00", "level": "INFO", "logger": "__main__", "msg": "Received signal 15; shutting down"}
+{"ts": "2026-12-16T21:42:11.231131+00:00", "level": "INFO", "logger": "__main__", "msg": "Stopping components"}
+{"ts": "2026-12-16T21:42:11.233161+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server /drive?on=0 failed: [Errno 104] Connection reset by peer"}
+{"ts": "2026-12-16T21:42:11.234426+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "fan command failed: <urlopen error [Errno 111] Connection refused>"}
+Background thread did not exit.
+Background thread did not exit.
+{"ts": "2026-12-16T21:42:13.239527+00:00", "level": "INFO", "logger": "__main__", "msg": "Shutdown complete"}
+{"ts": "2026-12-16T21:43:21.103799+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-16T21:43:23.830203+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-16T21:43:23.834140+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-16T21:43:23.858166+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-16T21:43:24.899991+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (1.0s since reading)"}
+{"ts": "2026-12-16T21:43:27.956404+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T21:43:27.964489+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-16T21:46:23.932959+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:46:24.932929+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:46:25.933258+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:46:25.942435+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.0s since reading)"}
+{"ts": "2026-12-16T21:46:26.933294+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:46:27.933660+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:46:30.943627+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.0s since reading)"}
+{"ts": "2026-12-16T21:47:13.941798+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:47:14.941887+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:47:15.942191+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:47:15.953086+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.0s since reading)"}
+{"ts": "2026-12-16T21:47:16.942271+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:47:17.942276+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T21:47:20.954225+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.0s since reading)"}
+{"ts": "2026-12-16T22:04:58.896456+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mySjsTVrCYkUGOJpxa2e -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:05:00.794651+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:05:01.632726+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797458698.jpg"}
+{"ts": "2026-12-16T22:05:04.307165+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:05:04.348770+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797458698", "source": "api", "blurry": true}
+{"ts": "2026-12-16T22:22:41.259581+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command UI9Y24tDsgbDiv5njSH1 -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:22:42.919500+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:22:43.084173+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797459761.jpg"}
+{"ts": "2026-12-16T22:22:45.295546+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:22:45.299087+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797459761", "source": "api", "blurry": true}
+{"ts": "2026-12-16T22:23:01.480770+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command HboXw3XFgWJoWzUBcwgN -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:23:03.147805+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:23:03.247136+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797459781.jpg"}
+{"ts": "2026-12-16T22:23:06.269400+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:23:06.273297+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797459781", "source": "api", "blurry": true}
+{"ts": "2026-12-16T22:24:15.689712+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command yYq7N6CoabIeMIWjIxRA -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:24:17.356535+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:24:17.433320+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797459855.jpg"}
+{"ts": "2026-12-16T22:24:20.242029+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:24:20.245511+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797459855", "source": "api", "blurry": true}
+{"ts": "2026-12-16T22:24:49.457591+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mW0i6N5eZUkwBiyyDQql -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:24:51.111555+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:24:51.185813+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797459889.jpg"}
+{"ts": "2026-12-16T22:24:53.452052+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:24:53.457714+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797459889", "source": "api", "blurry": true}
+{"ts": "2026-12-16T22:28:25.782974+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XLMRhFqq8Oh6CIJk56oj -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:28:27.469247+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:28:27.548937+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797460105.jpg"}
+{"ts": "2026-12-16T22:28:32.953207+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:28:32.963700+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797460105", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:29:59.009095+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 2WsVbnenlgMCNzPLxlXY -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:30:00.672080+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:30:00.757386+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797460199.jpg"}
+{"ts": "2026-12-16T22:30:04.032844+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:30:04.035948+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797460199", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:31:26.856364+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 6xBirYkqpzRUKcthTPyR -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:31:28.509520+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:31:28.735011+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797460286.jpg"}
+{"ts": "2026-12-16T22:31:33.268873+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:31:33.275272+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797460286", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:31:39.407679+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 1UArqotYY3KG7O50DNGp -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:31:41.065130+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:31:41.150040+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797460299.jpg"}
+{"ts": "2026-12-16T22:31:44.509744+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:31:44.512795+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797460299", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:31:50.215096+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wZiVlNpQMWHfIYzeIJ1a -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:31:51.870777+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:31:51.940379+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797460310.jpg"}
+{"ts": "2026-12-16T22:31:57.793579+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:31:57.803355+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797460310", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:34:09.933076+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command aU1SbjQiVaOE0qqPAOm6 -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:34:11.611871+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:34:11.688390+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797460449.jpg"}
+{"ts": "2026-12-16T22:34:14.395684+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:34:14.399751+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797460449", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:34:34.031189+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command loDFcOShGnPTqYY67Gkd -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-16T22:34:35.688482+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:34:35.755136+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797460474.jpg"}
+{"ts": "2026-12-16T22:34:38.927401+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:34:38.931664+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797460474", "source": "api", "blurry": true}
+{"ts": "2026-12-16T22:48:05.251035+00:00", "level": "INFO", "logger": "__main__", "msg": "Received signal 15; shutting down"}
+{"ts": "2026-12-16T22:48:05.251742+00:00", "level": "INFO", "logger": "__main__", "msg": "Stopping components"}
+Background thread did not exit.
+Background thread did not exit.
+{"ts": "2026-12-16T22:48:07.264488+00:00", "level": "INFO", "logger": "__main__", "msg": "Shutdown complete"}
+{"ts": "2026-12-16T22:48:07.657543+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-16T22:48:09.345969+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-16T22:48:09.347686+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-16T22:48:09.368925+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-16T22:48:10.358546+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.9s since reading)"}
+{"ts": "2026-12-16T22:48:12.098431+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:48:12.105946+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-16T22:48:39.074472+00:00", "level": "INFO", "logger": "__main__", "msg": "Received signal 15; shutting down"}
+{"ts": "2026-12-16T22:48:39.075056+00:00", "level": "INFO", "logger": "__main__", "msg": "Stopping components"}
+Background thread did not exit.
+Background thread did not exit.
+{"ts": "2026-12-16T22:48:41.087468+00:00", "level": "INFO", "logger": "__main__", "msg": "Shutdown complete"}
+{"ts": "2026-12-16T22:48:41.482920+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-16T22:48:43.121524+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-16T22:48:43.123286+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-16T22:48:43.142442+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-16T22:48:43.213420+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'co2_ppm': 1243}; dispatching AI job (ts=1797461323)"}
+{"ts": "2026-12-16T22:48:44.140401+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.9s since reading)"}
+{"ts": "2026-12-16T22:48:45.823309+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:48:45.832632+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-16T22:48:47.563995+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:48:48.414991+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797461323.jpg"}
+{"ts": "2026-12-16T22:48:52.038205+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:48:52.068200+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797461323", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:49:13.239055+00:00", "level": "INFO", "logger": "__main__", "msg": "Received signal 15; shutting down"}
+{"ts": "2026-12-16T22:49:13.239706+00:00", "level": "INFO", "logger": "__main__", "msg": "Stopping components"}
+Background thread did not exit.
+Background thread did not exit.
+{"ts": "2026-12-16T22:49:15.250934+00:00", "level": "INFO", "logger": "__main__", "msg": "Shutdown complete"}
+{"ts": "2026-12-16T22:49:15.657579+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-16T22:49:17.243767+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-16T22:49:17.245353+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-16T22:49:17.268834+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-16T22:49:18.257479+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.9s since reading)"}
+{"ts": "2026-12-16T22:49:19.904864+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:49:19.914431+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-16T22:51:32.427175+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm1_0': 107.5, 'pm2_5': 118.6, 'pm4_0': 123.9, 'pm10': 126.5}; dispatching AI job (ts=1797461492)"}
+{"ts": "2026-12-16T22:51:34.196404+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:51:34.953514+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797461492.jpg"}
+{"ts": "2026-12-16T22:51:37.694400+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:51:37.722530+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797461492", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:52:55.647880+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm1_0': 128.1, 'pm2_5': 133.3, 'pm4_0': 133.3, 'pm10': 133.3}; dispatching AI job (ts=1797461575)"}
+{"ts": "2026-12-16T22:52:57.312091+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:52:57.396529+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797461575.jpg"}
+{"ts": "2026-12-16T22:53:00.078764+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:53:00.085587+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797461575", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:55:01.672121+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm1_0': 38.4, 'pm2_5': 40.0, 'pm4_0': 40.0}; dispatching AI job (ts=1797461701)"}
+{"ts": "2026-12-16T22:55:02.673028+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "air alert {'pm10': 59.7} right after another AI job; no extra photo"}
+{"ts": "2026-12-16T22:55:03.335266+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:55:03.611475+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797461701.jpg"}
+{"ts": "2026-12-16T22:55:06.632366+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:55:06.635902+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797461701", "source": "api", "blurry": false}
+{"ts": "2026-12-16T22:55:39.682188+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm1_0': 458.8, 'pm2_5': 477.5, 'pm4_0': 477.5, 'pm10': 477.5}; dispatching AI job (ts=1797461739)"}
+{"ts": "2026-12-16T22:55:41.348611+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T22:55:41.495487+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797461739.jpg"}
+{"ts": "2026-12-16T22:55:43.875524+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T22:55:43.879315+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797461739", "source": "api", "blurry": false}
+{"ts": "2026-12-16T23:00:28.721517+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'co2_ppm': 2065}; dispatching AI job (ts=1797462028)"}
+{"ts": "2026-12-16T23:00:30.382870+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T23:00:30.578732+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797462028.jpg"}
+{"ts": "2026-12-16T23:00:35.913163+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T23:00:35.922480+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797462028", "source": "api", "blurry": false}
+{"ts": "2026-12-16T23:02:32.739272+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'co2_ppm': 2630}; dispatching AI job (ts=1797462152)"}
+{"ts": "2026-12-16T23:02:34.402998+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-16T23:02:34.499212+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797462152.jpg"}
+{"ts": "2026-12-16T23:02:38.665269+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T23:02:38.670003+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797462152", "source": "api", "blurry": false}
+{"ts": "2026-12-16T23:09:36.016454+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command zapCfjIEknGPJmtiCR65 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:09:36.863941+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FJVg52ExOI4I8ChRozWY -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:09:37.333194+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5tEls1ocyE4Ld990mQKd -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:09:38.342960+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:11:53.897410+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jlr2FMjgBytg1xPVe94N -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:11:54.626147+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 8su29YuR37CYlIgGAaZt -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:11:54.935185+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command R3vKZriRzSm6UB3c5OnS -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:11:55.509705+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command oE2XWumj5zCTcwMQZtZ3 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:11:55.770099+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command qXsB5oNmFA7P6jYr7nGT -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:11:56.847618+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command yGdRVo1x9sfxxnFRb5CB -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:11:57.854675+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:11:59.205594+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 43Evf4UQp2aKz2lA7mKZ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:12:00.236849+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7eg2Gkq3YDZAQwrw8zBg -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:01.243925+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:12:01.516619+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ZPS2UYNPuJX8mSHzQSIg -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:12:02.071757+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gO6YFlKjRzb1batXpoS7 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:03.078977+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:12:03.482181+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command J48BxR79pGmc2xmCjg3s -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:12:04.523183+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command LSI2kRWBEyD0FD92OsQ6 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:05.530712+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:12:05.827197+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command aQjv2sg17AvIEmiR1Jj0 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:06.622652+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 6pqZ63fD5lNE9W4RJQrw -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:07.360337+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EUcQbYqpHQYW6lowJAoM -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:08.385365+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command KA2ixzSSXxrJh53JXRxJ -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:09.392689+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:12:23.022843+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XJP35nuqYY0IoWHGuKrd -> done", "message": "speed = slow"}
+{"ts": "2026-12-16T23:12:24.338496+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ENQecKu4ROlckHqNsDgm -> done", "message": "speed = slow"}
+{"ts": "2026-12-16T23:12:25.037949+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9fAK19Z68p9mt9sV8xs5 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:26.045184+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:12:26.422132+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command MWcNUpM4IOI97F0JeKwf -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:27.453965+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:12:46.291987+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tiuuiAaFBGUZ7gE5C5vO -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:47.019018+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 1IfCXtWgSFRgCEh8OHOc -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:47.571489+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BfDixDcTqpiKtGU4t5Ue -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:12:48.703937+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:12:50.037217+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command fvte7FPYke9VQXAbYyZ5 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:12:51.112876+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:13:06.388638+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command raRGujxACywJNSJet9ke -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:13:06.783893+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AEwRWyPtg3hZi5acuv4x -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:13:07.268943+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command WTdYk3Ssrb9Op8SctrcO -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:13:08.330257+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Q0sbmCa9cQEHqr7TiriO -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:13:09.035459+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command koXEqWC3DnYgMgLDcFwG -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:13:10.054684+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command aGms63h3zW4a3FQnrg7u -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:13:10.582756+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 3eqCXbrbgVurXHqNpAvJ -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:13:10.898966+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command YREY6rWTkuWnIGwdLtCt -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:13:11.276659+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9hyGtyqWK6sSDHbTNtIW -> done", "message": "stopped"}
+{"ts": "2026-12-16T23:13:56.909368+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command bmIOw8rwZNas8DBZdUxR -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:13:57.481361+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 6a0ROSRHwD3Yrw6wPY0W -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:13:57.946347+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7PUcGhc77jp1dKCU1rTF -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:13:59.041571+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command CAPdkd4ZahfWHRkXENE8 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:13:59.748135+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command sBWViuF0WeQPqdjLIm0t -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:14:00.855913+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:14:02.315989+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jdblNWFjoCPGIhKAjCGY -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:14:03.463830+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:14:07.922971+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JmNwLboc8brlH28Ogg54 -> done", "message": "speed = normal"}
+{"ts": "2026-12-16T23:14:08.452678+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jfT6iQ7SLUGQsCkQnviC -> done", "message": "speed = fast"}
+{"ts": "2026-12-16T23:14:08.921572+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command kPRHF7gtLuFU0fmwyJJc -> done", "message": "speed = slow"}
+{"ts": "2026-12-16T23:14:11.993481+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Y93zptCTeEGvgDmCgqqI -> done", "message": "speed = normal"}
+{"ts": "2026-12-16T23:14:12.443668+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 2IICY3iPvJOCwSWrk9Vg -> done", "message": "speed = fast"}
+{"ts": "2026-12-16T23:14:13.852485+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command oyPuV7RCVvVvGtoGdN3d -> done", "message": "speed = normal"}
+{"ts": "2026-12-16T23:14:14.892401+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command fkGRuW7KrUmEstTG1mSR -> done", "message": "speed = slow"}
+{"ts": "2026-12-16T23:14:25.301628+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command oJD21wzj4BWItI0iqqRL -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:14:26.090414+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mw51TLejcTK2u6bzv6uf -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:14:27.111375+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:14:27.210614+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tnhyYVwuzQbWmlEyGa7E -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:14:28.319086+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:14:29.323027+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hdw5N6C80ffV8jsXBHjk -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:14:30.015395+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wyuhvxOeqS2aPtDAEDjE -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:14:31.094145+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FrBNFzcuPgPt5V6Euvuf -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:14:32.132040+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:14:32.951172+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hEjHLFCLDWfloAsCYPGl -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:14:33.960001+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:14:34.882327+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command z1BseoGogmHaGMuykQnT -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:14:35.360489+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Gnvg4PxiqKRXRzMEjMU5 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:14:35.786879+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AkTtcowzNjgktIhEBZcX -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:14:36.794371+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:14:37.422742+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command opPTKILgCjkWGvcJCHgI -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:14:38.431878+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:14:38.655110+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mZhz7j841zCuVvaSHj6n -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:14:39.190398+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command juc5FZZA3lQ7BzzY63J8 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:14:39.465922+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ZJ0xiDPCjlDEyZMupVem -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:14:40.480168+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:23.023930+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 06rmYkSN1Z9pVkMqA8SN -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:23.744028+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jhpDU5s8YHMgLfEWIg6L -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:24.793883+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vnM4UyVG8QQlVeIc20EZ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:25.801525+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:25.924652+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wCLkwRUcPV2vkH38RAAq -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:27.008598+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:30.971709+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7qMXL498tjhW5OoRcrsP -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:32.019398+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:33.812369+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5Lb4g9ICJQNOf3yM9nPQ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:34.287132+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XhlhxLCw4AIxnJTxxJ0Y -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:34.793650+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Lm7DDre6Qn8yPLZ5VXKK -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:35.302383+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 2mjDeGry0x7McVY7IN5C -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:35.801454+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7lUjmaJZLxGFku53qcaU -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:36.643828+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command r8Nnsuwv90rXMKRLeSaN -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:16:37.652861+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:38.360867+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command eU62IgzjwxpTJWD6GHjU -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:16:39.460173+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:40.821085+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command W6DgZgV9PcEqKhbhf1q0 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:16:41.870559+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:43.175978+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jINVKJmJaggsBkTWICX7 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:44.280287+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:46.446082+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 8QxqtkQ2a9t3M8J6vaSY -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:47.489984+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:48.385691+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command VjMGNUlxInyqTx2M7kuy -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:16:49.498160+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:50.248321+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 70XFdeJbEm8uBeWifZAX -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:16:51.309048+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:51.564947+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EsiQb1d2xhwoRTTc6zuX -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:16:52.572044+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:53.525506+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command qtH98rGnTiW1sCYO0e1P -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:16:54.581068+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:55.006557+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wyEBuBlz7NlvjuRqQJwy -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:16:56.014173+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:56.370054+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AURc9WbUur0uVDBFIPJD -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:16:57.421285+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:57.765114+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mKQKa9RMm98xPomf6zsu -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:16:58.829004+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:16:59.996232+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ZN8XXYprPHqfoZxOuinz -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:01.037520+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:17:01.892264+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command px8B6dZ9TB1NfmS70Ysy -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:02.382047+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command m5Qdq4gQhV3Zwh39tnbe -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:02.656070+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FZeBAf2KpumM92v1fRmM -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:03.170106+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command n9D8orLT5mOwUGnTv0eG -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:03.745277+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9ph5Hb0f7GR7PdPy0cyQ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:04.169454+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5N63Io2TU8I2MPfc9YaQ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:04.738886+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command HMOUV5jdX6bvLMoQMyxM -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:05.792608+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:17:06.539276+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command HHBPoOyMEYVjFpEATwMR -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:07.249599+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ehG3J6kDY9D76KkWtVaY -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:08.257983+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:17:08.620618+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command R5L4qYaFRN8M0ywPEtyZ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:09.395390+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JgvZCyKyOTieLanHuckN -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:10.465476+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:17:11.100900+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wx3xboqq4cycUMTnpwkn -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:11.816860+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 3r8YqPT4tKCcn6XNWQAF -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:12.430215+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jZhTxK6UA1jKaOlteekw -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:13.012703+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command UoCzZY4FzZOGPQmwVPiI -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:13.755085+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command nEbpZi6s152sw1QfxkGU -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:14.063625+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hxuHHenXZ2SEH4sQee0m -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:14.354500+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command eiUGgn0HPjc0Y3lH3sR7 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:14.803849+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command TFU59xRAk8B7pmIph4TZ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:15.293432+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command sMukYa89wxhrl2PO0P9q -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:15.528803+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JpyIfkV8N9crPcL75pme -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:15.810025+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 17BzjeXlnHIJuHJ6WPIu -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:15.952026+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command qODeLWFXeSFl7k5pOnNN -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:16.097767+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command plamd4hj8qwXvv758pak -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:16.291192+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hTnco0i15TD2t0bN00ky -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:16.470797+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command T9pNkcal9Dog9ZhF1nKk -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:16.661767+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ObAuLvB1i4uVrECK8sUQ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:16.829448+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command lR0QzdGIjIWad7FtR9YA -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:17.000906+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FryY6ek7f3CDOfV1iRjy -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:17.162046+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 4SiGnHiVE3wisB7H3mu7 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:17.328999+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command UbYiJM6pdh1iD7vTjqrG -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:17.502300+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command m9IZDYyrXSA3C63CS4FA -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:17.674120+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command cYRMTPiyjB2XYlFY6Y0A -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:17.832260+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command PU5UiDnLJw8mcAXKOTi4 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:18.277408+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command IOz0AyeamsdZz3wCQ5ms -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:18.341118+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XN9Pe3fn6dV5QkOuubEm -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:18.398751+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command K5Ug1JShpxYnpep505DQ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:18.552657+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command WnUEQ72uiixVQaUnAPxO -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:18.708950+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gb0YSUNrEl3pjtBQHXgZ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:18.881474+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command iwog75AZQDCeS03iFMOh -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:19.091069+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command lZwhA5Flh7q14WpFgloA -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:19.248819+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gju6JyGywYnFbZnqM16T -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:19.475692+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command erj6rWrvHPQk5yOuVAlv -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:19.712080+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command d8qAcKNt450ouA6dJweS -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:19.847477+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command B7z6f1iWXWJzwNlMiLsw -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:20.136580+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command nA4DgzH4cAUuZxH1GQEB -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:20.438165+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ukbgSQyvUnK99NqJC1Nx -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:20.663432+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jNFs709XmFwEoYp7Z7vS -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:21.085376+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command TpQoq97fCrzvO79yG7dp -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:21.243685+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command CY9dn2Sr2ngLPiXBsmhc -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:21.535825+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command s0GNHOtHHVSWZ9h2zfSM -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:21.940859+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mffYMzFTdB1JXfYr8bwH -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:22.235258+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command d2ZTKPkeHm03m7pfhRcv -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:22.351218+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command w7YVMIdJn8RPEmXULwQI -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:23.109093+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Hik2FR7NkusIuo4c3ol6 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:24.162105+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:17:26.685585+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command O9DIXfpyhDcZMNqxNs8Z -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:27.771963+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:17:28.307459+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command zvJITjIl0a9irfQlqWmt -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:28.390244+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FIHtWOP3u6yM14Yx76DL -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:28.543871+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command HFc6Gd9JmKASyyjESOtP -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:29.550964+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:17:34.991573+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command UTQXtg1kAgq1y2xxTKq4 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:35.903360+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Noshs55Y1jOy8wfjnddt -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:36.259687+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command miacFxNrQTqDIt6ym0mX -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:36.652823+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command j9KHuDlnChqrbca1yNM5 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:36.932217+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 0c0KMMgVsqHd0wDk18iZ -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:37.170235+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9RyP5dAhRaTHgCwhQCFO -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:37.446189+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command x1XoZ0poVtw7s2XbseTs -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:37.586522+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command HGlkBjNwHNIPc9TyIQls -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:37.805194+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command e9ZW5xUGEbiyZ7743KMU -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:37.995732+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command dT3wEWN1afitTi9unE3S -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:38.210384+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 0HLF6Yl0WR5um40qTY3t -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:38.350930+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wtUPu6cO1lFB1cMdKuBh -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:38.588008+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ZALBOJoXW00EepPTinVN -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:38.778342+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 6TVCNb5l2wxhqEX5aqca -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:39.009499+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command KuD4QQFgUAOA0A5C23QX -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:39.167087+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9sFMoc7JelBl5ZiiRtJE -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:39.293862+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hP15GBQqQXXBKxszFdom -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:39.526667+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command xmj8onJnaLnJY3G5Az4x -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:39.681688+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command QP03M9leuggsnifSbwAV -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:39.900949+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command bQlr8z2IyHwh0oYrljID -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:40.205251+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command q5EiZDW93YrvnsJ15X77 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:40.294755+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 84mKsqwDi2IyHwBGUcbo -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:40.448439+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jiGs0OtQqOw1BhtvKggY -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:40.701134+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command YAqaVSRhelGZAYqJgB1K -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:40.912383+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jHEVoa79d4LTVotHN8TI -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:41.111008+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command oaPjtnJpAlt3G1SSHqDT -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:41.310972+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hsWIvzqHlKlDuoB4mEsM -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:41.492038+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FQOrVj4vQJUNtewrwIMl -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:41.712218+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BtLouxfHk3gmN8sQkVjR -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:41.883994+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command sH0Y2TSx5o8NQ9xEhyeS -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:42.052987+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command h9IDhS6Kag6ggAWSLwf8 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:42.245140+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command e5qPiKIi5YHsjZkzVopV -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:42.414475+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command zKVbIQx9uG1TdGwchswh -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:42.753474+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command MupoBR4ZpH9b9udGFvPG -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:42.808420+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vWyNuSuZZO1vtXvtwCMW -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:42.989012+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jXeiObV11VEvKRjQxAmS -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:43.201555+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ONzFSmk0F5KpAEo9oemf -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:43.378808+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command DbHA1pIpq9mBq5Dgy2pN -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:43.606663+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ikwYtEnXwsr9tZUStWp6 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:43.923186+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command CFXBre3PBtPQypqC1jmS -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:44.103025+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command G6iz4EndMnaXMgzTmWNo -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:44.300394+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Uo3UT0ttaMOPlNpr2nfO -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:44.526917+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command IgG4Uy0mA0Vm8a7pulgY -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:44.830638+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command qDJwqAjAw2VyJylbL940 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:44.957298+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gO74c4JbekoC7bF2E82Q -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:45.179735+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command c6nxBEItVqNdQXclE3bz -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:45.382529+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command e7kxxkPkHdsFmsHGASVu -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:45.579991+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 97wJeKYMlJbI9QFiohRd -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:45.815615+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command fHsfcdWyw9hlpuTzt86m -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:45.940242+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ry2JxE3iQlnHBim0Lrjm -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:46.144112+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command DXPigVUYhoRFAphEwwNa -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:46.385642+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 4gYlUhdHzX4DlBKQGUoe -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:46.567393+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command U1m3Y71ynXc5lHNcoSvT -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:46.958982+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command d1gyIRDlhkCIxUGObA2J -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:47.055877+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wLhuc7jsgIZCbyfDqiAB -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:47.242258+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command pip2vkjoNDgnDmpkJA38 -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:17:47.515028+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command zyknWluNqCmhO4NaSrtT -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:48.234916+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 4sjVYI8gVey4gw8kOfFo -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:48.536479+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command cNhsrfZPm5y918ZKGBaW -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:48.670805+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command yjfQRVmw4Yzr7HGPk7GO -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:48.869657+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gVXvTY0OEYxkyWSh1Vxg -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:49.367378+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gB7PmFuAyEJzQKoXQ3Sk -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:49.869641+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BJ8Ky3rnwUa9s6QEfycL -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:50.379770+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command o3orstjWnUn3ebjbNMj6 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:50.543457+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hYUZoxMEq5JfT44D26V4 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:51.356114+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command qjn5uXdatIiWJcP8n9Th -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:51.765750+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command q2v2lYbODIntKH32SX44 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:52.284508+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command qRTuKGk1f46YogzGs5v2 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:52.639052+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command e8drPSHKkQsRnjdbwHr9 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:52.911914+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command j5ipkHtRug2YBOpAjJp3 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:53.989511+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:17:54.214666+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BhEOBT7zSwZgWjeFCJeJ -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:54.582624+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command GuRRJ8MMvAoFZsyPOMn0 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:54.920476+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command A68BozYJecqPtnVdz6Sd -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:55.445736+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mjorH880ApDH5UElCL3T -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:55.915562+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command bZqND5QVv5l6KOXvYXue -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:56.397216+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command OuslghrVkkXjtB7ZhEQA -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:56.644397+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command T4m9lJzYFsdwtaOmFa7O -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:57.124672+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command PFipT7THeFwQeOvmcfZ4 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:17:57.351599+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Zxh4aWr5aWdhIaCtTIp6 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:57.887968+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jdqWY13z2UucdZTzP08K -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:17:58.204626+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 6FdqSYZT1aBLx6AxYoyd -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:58.707969+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vevoECWvB2o3lqypozjo -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:59.196224+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command nPvJbDh07mI9BnAlReWF -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:17:59.694701+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command V26R8q7A0NAGoldJzIEW -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:00.204201+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 12NpfSIJJ090sCcl6IHe -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:00.690671+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vwUmjckOvaDp4soUNHPE -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:01.198935+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hjxnUelUWfSZ4nOXrvQI -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:01.718644+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command iAIURBAflyKHy5n0Vcyf -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:02.205173+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command lv0pUQZ1GnSQVAsjT8WF -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:02.714311+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command yPgqZIYMBUpn98TGhl6h -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:03.211865+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JQw2zpMe8RORAzsxkGnS -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:04.287824+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ZHDq08DmjfT5b1udnc5h -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:04.719833+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EPxHQ9VvaljNbSlJNfgO -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:05.065800+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command k3TKjDysPW72KXga4DfG -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:05.577621+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wMnn3laGz2nTZFuh92K0 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:06.016010+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command IGipfQqERhJtNKfuaSTa -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:06.501122+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command lIOuu7TO7oDL5ZpDDOni -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:07.001675+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JC2OJ0Pk8GyuBEgGGFBP -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:07.495421+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 4I2IhbqvdDoh8tWXdCor -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:08.195786+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BCQ0IWT953ITLuEPDBkH -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:08.702987+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command dHbdp8PF251FShoej4FZ -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:08.782469+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ijyrPeOZ15tjDpuFHW4C -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:09.273737+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7mJAIyYwPwqo1ibIDg29 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:09.770930+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command uUFQWrHddWlZ64wHHUUJ -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:10.273820+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 2drNdtR1dcc2gr2byWcg -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:10.458906+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command TCOvpXxBBOasRfrXfS1g -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:11.009331+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mY8xfVXX3RHXRFYsO23L -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:11.114215+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ldPnPLpTTYXKU2LUvtxk -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:11.206333+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wn0IpUbthuDWNXn4vnzc -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:11.747116+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command xyLryqhdZKaohyFdSAS3 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:12.180263+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command RvyLPb4tajWUvzqAGPkN -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:12.675884+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command kasi03vb7B0m0LyWyWLw -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:13.179514+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command uVHxzkEhzAAeh0BAbrWn -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:13.684773+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command WBxZ677OnUOuLyaeeaBG -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:14.239547+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vl2LaIzy3K5y5cEGQ1Hb -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:14.732389+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command A3cCr0appNQTkPaS5iGi -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:15.201445+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command YEuSCbxjsSaiPvuIlmjt -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:15.701917+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command C96NGLg5rB932giTMwdS -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:16.232141+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5gUkJPkB9NQIqkLY1WLm -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:16.758902+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ppCOx6PVbAVNhE9rgEgm -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:17.278678+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command sizuhC5TjSEibNut8kOc -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:17.502877+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wUjwTGIQ1SzECxkkcO58 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:17.997417+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command TrXIGnY9SfIeREaFGulo -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:18.192908+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command xJH2t0Rt5O2YauvfGcNL -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:18.696380+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command QlBta405w0G5fIk21biI -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:18.966544+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ACg6vQkVVmWatuu0QL69 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:19.484806+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BQuCZHdP5oDqA9o2JyuB -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:19.970779+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 0fQl1unCe7XipBIGs1Af -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:20.508819+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command bOye29WePyRVwhTaRELR -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:20.979501+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command qfHHMiWc0e2aj54CsVgR -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:21.493186+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XzQbghMO70kqgfurD4nN -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:21.827214+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ix1qLPfupOERRaZ7Gnbk -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:22.348645+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command O3lbc5iJwJkNdxYiQ6Eo -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:22.826138+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XX8Td8sWVr7y9R9kgaQ8 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:23.059269+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command d6ykZHiYbB5UT9yEiokv -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:23.464098+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7gChMTvscuD219SqXBdV -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:23.964168+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tpT8pjQqJ3fhhL9bcTTJ -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:24.496027+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command VfddEi4jBoMQhHRtrp6K -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:24.635774+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mxcUBiUmHamO4MB0tukW -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:25.140751+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 1U76ZnNkYy6yyUGosYYk -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:25.690922+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EMUydGRKygCpqAmTrhh5 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:26.199110+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command LKFcyLQsTTsRmfDoi71K -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:26.607981+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command sbPProCFNriGPB6ZQz86 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:27.114615+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command c1rF8dl6Oe70gcrMR2W8 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:27.619776+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ETnzSBUMzzixuCmBhuzl -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:28.111827+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command PcvF3AX0NZj3PK9aMlA2 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:28.620527+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command eGMVXqE1jOrDAnGpZqvs -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:29.133096+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command PyImNx5IxNu0opbs532Q -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:29.190205+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vv3XcHXtNwFSyoRxKUCf -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:29.639831+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command OUcyxO6fqyw0g61r4jnt -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:30.150294+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command WK09YstPSMyKAbT1zbdZ -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:30.647805+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ID6wcW8gBBdS7wgMQCeh -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:31.151061+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BE8OXrCEHdXhea372hv1 -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:31.439811+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command q7fC0VESscMUH9B5I9x4 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:31.971809+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9Ft8kvykUDBmJjDmDkaO -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:32.185596+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command pQthOHHbmqdlJB6av5p0 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:32.703000+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7pJ3fLMIwkxXkNYbsy6p -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:33.024197+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gUkYUA7xK3X7uFU74B77 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:33.514933+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command z7DD9zCEYXDmyLZLAqOC -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:33.712247+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command kEAKulS2PzK3Vq1qSDI4 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:33.824995+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command LLoxMw6cgDneVfKDvy8M -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:34.057950+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command yyGm0lATZCxlQoMJ51Tt -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:34.473905+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 2U3ZyD5BkWDUEKqzcgXE -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:34.977125+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5Qahf2EgEM3mqRXbYWZ4 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:35.470928+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command lvwrRNFyndONoBgV9DSp -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:36.017573+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7DUzHXWtdCrd928Yhomm -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:36.244598+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command IkNIcAKTq5Lwf1xk0cZq -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:36.764017+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command adAFjdkgNMHpiuRyWgIc -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:37.258345+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command nEWpT7pSt3uwoQ3Fs2cW -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:37.760309+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command q2XtBkbnhVFqr1M6cCkB -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:38.265621+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command otOyzGVsa2BM0ojZ93i0 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:38.777861+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 0UTv9IUBnWYIWQ0cgRkx -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:38.836306+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command LPgX9kRsWZMCsHckZmn3 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:39.332817+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command xcuSXS31jfbuBP0qYq0X -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:39.480019+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BxnMiNq8fTA7WK5V55Q3 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:39.923799+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command rmlJBvOt13DdsZAmyavQ -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:40.421519+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command pELsjTuS3Rjn1RhelFaP -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:40.725469+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ocyAMbxd6CzW31UJTGMo -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:41.237286+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command CsK46T9a3RhmkwJT2zMv -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:41.580988+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hhGF7X2duwYQur8y774v -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:42.076180+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command mJo7gM0VF7xWRXGL1f2T -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:42.577836+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command R48CzXzSHWx9YrjU9Cco -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:42.641332+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command RZTqjyqGI3nBdgwag6NA -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:43.096731+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Sujgj65mipODABXCoKOz -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:43.496475+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command fuHQXTJ177HIh5nO5L6M -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:43.917756+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EQu03w2DJ8IFTrN6M3JO -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:44.414971+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command UOIMn994sjxUNVuJASna -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:44.897450+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gf0Nf4bVGT0KPnqhFbfG -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:45.295406+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9tMz5m60q74QxGY6Dy5C -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:45.798891+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 4cDR7882EZUGQi6USQJ9 -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:46.297534+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Vj75OdBTuf7NKkKcnkU3 -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:46.796402+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command w28tlB25xttxpUQclpfk -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:47.219843+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 2fpzz7VuUaH8yU6APTOE -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:47.811666+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command VXhMSWWz0fR0Xtv9b5b8 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:48.238416+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wLz8WLUHTAiY5ae9je4u -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:48.721549+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BxMNT8DkTl1bN6YIhqfM -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:49.152062+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command RibCvPUT8G2FsqxqqgHH -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:49.671990+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9BwOOupwAPnPHxrNgmoN -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:49.839709+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Phcsnz6l9osCLy5V4UQm -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:50.303696+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 89wu2mCWe2cmHrPX6Ro9 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:50.832684+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wxAapZ50Xh3rFGsTkDaN -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:50.899159+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command DEsaDyzisdd9nN9A7iza -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:51.350434+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AyTu8Nl1HqQJdr5BvQgX -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:51.705278+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 3yGWg6mPeG8S6nZ9Ac9J -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:52.762650+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:18:52.940210+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command m4odsW5GBVKDVDPqBQie -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:18:53.970299+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:18:54.502159+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 6XnwqUReav8AGeXiC3wJ -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:55.578193+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:18:55.663187+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command DjmnEOczwdxyGfVSF3r5 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:56.695527+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7ZdZ3QI7LgAJee0qpEeV -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:18:57.466702+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command xNEW6RAjrM9WlHcWLRMu -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:18:58.588694+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:18:58.755287+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command h1WOboKe932pV7olLq6W -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:18:59.799475+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:00.276468+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AYl4MGRglpLkgxro6AQM -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:00.787269+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command n8qJKuu6yoDBVdh75jqI -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:19:01.809269+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:02.707438+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command yP5KQbBxKeMBmA08hxB1 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:03.404755+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vq1UeitFnmZZgmn60Ogb -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:04.290980+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7oOtKus1mnPZ6AH941jz -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:19:05.423690+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:05.802698+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tqXZ4kUum04qGOWzrBBi -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:06.832390+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:07.304737+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command GcCelOfYio9lpri6PVdO -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:19:07.865371+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 22SZMu9ll0tbQB57vTu5 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:08.372875+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command aQ7cEKNcIDsxxFssCbeG -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:08.946769+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command u0bPwwy7KTgJ8NBfsvPu -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:09.718299+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command VdxdNPzvenAGmmS54XqZ -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:19:10.754892+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:10.928820+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 31vFlmfwzWMEKQCuLqRF -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:11.367489+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command WC6Jy0CISLgcqd7OfMkz -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:12.151817+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Je9iIYXLJJy36nU6uSdb -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:13.096264+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command KRxZaKsPvYYERAD7SPWM -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:13.267227+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9uiUTODr8ZdQqudalGcL -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:13.772881+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command h8Oa9CDPuhwO8d1Qw6FG -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:14.301720+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command U2O7PqLcQY8QipwLQOtB -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:14.602344+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command c0kFhzIXjG84e6IOtMnk -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:14.976691+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command DQ9xX2as4OSuh6450UrI -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:15.466037+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command GNPtc4BZaXAta2PATtSS -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:15.653107+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command rcKAhUdSELbaJr6hJ1ct -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:16.158551+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command nwyLMbve5IKIS5wYUvTK -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:16.347451+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command PBNKEQt6o3Jai9EjJyWk -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:16.848591+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BxUMMaBDEJ4y9Q8GmiHS -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:17.348892+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command CmRmxf3F5HX0sgAtKWv0 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:17.855316+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gC8Bb8rhpbs8wf0KPeKl -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:18.092110+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command fC8lyAHfQsLgPzSOZAa3 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:18.500084+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5GuPMK0TRUpooH3ktHKH -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:18.774172+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 8iH8ntvqq20PCCPbX6GU -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:19.187658+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command bXsfZ7uEPIkN3WZILqup -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:19.711028+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7pkW3nXHJrBr8KK0f3oq -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:20.295677+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command NN1J7DoSBFpYReL9ylNs -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:20.704419+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command xyK0pz8f4Dnem0vgo0ZT -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:21.159018+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command gSTOZ6iEBNgr2y9Ytbj7 -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:21.635130+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command j4Xo80ssWQZGvJJjP3sM -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:22.136853+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tWVTSwWqeBQuGKFd6cDT -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:22.638446+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command YaGwcHtGNr64CPq6otUd -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:22.994775+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5scS2gkjLbnnq28hrj6E -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:23.979518+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command N5pWmvfQSSBcxiR77MMf -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:24.509123+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EnjifXbXrNJRwsvdTJ0A -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:19:25.538150+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command GiQxMR3vrhaPpECeOYEj -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:26.026772+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tCie4iysXu2uZ91vRraA -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:26.530884+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command OKvGOiMoaIwvGDVg4mNs -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:26.873434+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ZiGrThoX1eafaAFymiii -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:27.118762+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JDToy8vXERqjOePKTo87 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:27.759203+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Ip5q5YO3uubWIa4pj68l -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:19:28.203782+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command zN2mAZ6BoSgwL0LyYs2N -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:19:28.951116+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 9sll561GB6qBCBRDfb7O -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-16T23:19:29.676491+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command cVUi77vPvIKRd55OAQ1w -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-16T23:19:30.814123+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:32.898377+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command GuwM92P8t82gclQUrANn -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:34.022837+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:34.362186+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command iUMvaub96iDicfTK1ANS -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:34.982299+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command J4Exyrrmx7vy1XUogSVt -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:36.035857+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:36.273946+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jjWmSxQfLlqU6AnJMO2c -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:19:37.282871+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:19:37.638638+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command HlvUEIpXmWcDJJnToVQd -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:19:38.693484+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:20:02.335913+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command n0s1miRvftBYMh5IcVo6 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:20:02.824256+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command jNPet7JvUb4WCtgX2gt9 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-16T23:20:03.176722+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JrqQooDOF5wBUomDed2t -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:20:03.699396+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tjffryJzNcdgsjE0FwgB -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:20:03.753650+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command hqfaEtODDSvT8BOICUWY -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-16T23:20:04.785623+00:00", "level": "INFO", "logger": "backend.commands", "msg": "manual drive timed out; sent STOP"}
+{"ts": "2026-12-16T23:25:19.941850+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T23:25:20.942127+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T23:25:21.942191+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T23:25:22.015531+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.1s since reading)"}
+{"ts": "2026-12-16T23:25:22.942342+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T23:25:26.016728+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.1s since reading)"}
+{"ts": "2026-12-16T23:37:59.058020+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T23:38:00.057716+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T23:38:01.057827+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T23:38:01.147505+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.1s since reading)"}
+{"ts": "2026-12-16T23:38:02.057810+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-16T23:38:05.148722+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.1s since reading)"}
+{"ts": "2026-12-16T23:59:12.531814+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-16T23:59:15.183966+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-16T23:59:15.187996+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-16T23:59:15.209248+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-16T23:59:16.280677+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.9s since reading)"}
+{"ts": "2026-12-16T23:59:19.270806+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-16T23:59:19.279418+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-17T02:16:18.019712+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-17T02:16:20.687212+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-17T02:16:20.690673+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-17T02:16:20.717590+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-17T02:16:21.783142+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (1.0s since reading)"}
+{"ts": "2026-12-17T02:16:24.828080+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T02:16:24.836252+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-17T02:30:42.925144+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:43.925148+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:44.925215+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:44.942301+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.0s since reading)"}
+{"ts": "2026-12-17T02:30:45.925317+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:46.926044+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:47.926073+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:48.926337+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:49.925997+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:50.925978+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:51.926056+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:52.926138+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:53.926244+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:54.926968+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:55.927092+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:56.927238+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:57.927356+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:58.927492+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:30:59.927567+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:31:00.927788+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:31:01.927964+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:31:02.927618+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:31:03.927754+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:31:04.927867+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:31:07.946099+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.0s since reading)"}
+{"ts": "2026-12-17T02:36:24.979939+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:36:25.980004+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:36:26.980320+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:36:27.003864+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.0s since reading)"}
+{"ts": "2026-12-17T02:36:27.980432+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:36:28.980459+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:36:32.005181+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.0s since reading)"}
+{"ts": "2026-12-17T02:39:53.010693+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:39:54.011420+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:39:55.011087+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:39:55.041643+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.0s since reading)"}
+{"ts": "2026-12-17T02:39:56.011221+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:39:57.011190+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:40:00.043357+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.0s since reading)"}
+{"ts": "2026-12-17T02:49:39.101234+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:49:40.101308+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:49:41.101601+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:49:41.147595+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.0s since reading)"}
+{"ts": "2026-12-17T02:49:42.101712+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:49:43.101911+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:49:46.148919+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.0s since reading)"}
+{"ts": "2026-12-17T02:50:55.111740+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:50:56.111799+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:50:57.111918+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:50:57.166763+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.1s since reading)"}
+{"ts": "2026-12-17T02:50:58.112177+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:50:59.112263+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:51:00.112377+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:51:03.168124+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.1s since reading)"}
+{"ts": "2026-12-17T02:52:10.123451+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:52:11.124202+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:52:12.123892+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:52:12.179461+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.1s since reading)"}
+{"ts": "2026-12-17T02:52:13.123993+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:52:14.124040+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:52:17.180761+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.1s since reading)"}
+{"ts": "2026-12-17T02:52:57.132468+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:52:58.133225+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:52:59.132962+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:52:59.191236+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.1s since reading)"}
+{"ts": "2026-12-17T02:53:00.133101+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:53:01.133195+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:53:04.192669+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.1s since reading)"}
+{"ts": "2026-12-17T02:55:47.156634+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:55:48.156721+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:55:49.156891+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:55:49.221357+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.1s since reading)"}
+{"ts": "2026-12-17T02:55:50.157147+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:55:51.157721+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:55:52.157344+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T02:55:54.222643+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.1s since reading)"}
+{"ts": "2026-12-17T03:18:23.172804+00:00", "level": "INFO", "logger": "__main__", "msg": "Received signal 15; shutting down"}
+{"ts": "2026-12-17T03:18:23.173312+00:00", "level": "INFO", "logger": "__main__", "msg": "Stopping components"}
+Background thread did not exit.
+Background thread did not exit.
+{"ts": "2026-12-17T03:18:25.184598+00:00", "level": "INFO", "logger": "__main__", "msg": "Shutdown complete"}
+{"ts": "2026-12-17T03:18:26.775498+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-17T03:18:28.295238+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-17T03:18:28.307887+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-17T03:18:28.332102+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-17T03:18:29.325829+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.9s since reading)"}
+{"ts": "2026-12-17T03:18:31.247404+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T03:18:31.259084+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-17T12:35:58.649080+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-17T12:36:03.856061+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-17T12:36:03.860456+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-17T12:36:03.879925+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-17T12:36:05.998986+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (1.0s since reading)"}
+{"ts": "2026-12-17T12:36:09.077001+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T12:36:09.085192+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-17T12:39:43.353842+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:44.353985+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:45.354158+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:45.373003+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> False (3.0s since reading)"}
+{"ts": "2026-12-17T12:39:46.354398+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:47.354482+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:48.354559+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:49.354601+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:50.354773+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:51.354863+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:52.354936+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:53.355866+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:54.355308+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:55.355390+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:56.355498+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:57.355604+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:58.355702+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:39:59.356469+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:00.356634+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:01.356831+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:02.357016+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:03.357222+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:04.357317+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:05.357462+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:06.357645+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:07.357444+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:08.358010+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:09.358161+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:10.358377+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:11.358357+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:12.358654+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:13.358748+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:14.358870+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:15.359083+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:16.358863+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:17.359179+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:18.359446+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:19.359582+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:20.359724+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:21.359905+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:22.360037+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:23.360239+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:24.360571+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:25.360568+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:26.360839+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:27.361112+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:28.361111+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:29.360825+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:30.360979+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:31.361102+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:32.361196+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:33.361306+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:34.361783+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:35.361795+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:36.361912+00:00", "level": "WARNING", "logger": "beebreezy_bridge", "msg": "nav server unreachable: <urlopen error [Errno 111] Connection refused>"}
+{"ts": "2026-12-17T12:40:39.382226+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (0.0s since reading)"}
+{"ts": "2026-12-17T13:24:20.759542+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm1_0': 68.7, 'pm2_5': 71.5, 'pm4_0': 71.5, 'pm10': 71.5}; dispatching AI job (ts=1797513860)"}
+{"ts": "2026-12-17T13:24:22.613342+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T13:24:24.965324+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797513860.jpg"}
+{"ts": "2026-12-17T13:24:29.539974+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T13:24:29.703266+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797513860", "source": "api", "blurry": true}
+{"ts": "2026-12-17T13:33:12.413460+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tXunylCZLwzf3fDdEf8d -> done", "message": "photo + AI diagnosis started"}
+{"ts": "2026-12-17T13:33:14.067400+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T13:33:14.637004+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797514392.jpg"}
+{"ts": "2026-12-17T13:33:17.400033+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 2Ifp2hoZGC8HLYDtfwme -> failed", "message": "no reading yet (or a diagnosis ran in the last 10 s)"}
+{"ts": "2026-12-17T13:33:18.127163+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T13:33:18.131822+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797514392", "source": "api", "blurry": true}
+{"ts": "2026-12-17T13:35:25.859010+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'co2_ppm': 3031}; dispatching AI job (ts=1797514525)"}
+{"ts": "2026-12-17T13:35:27.517167+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T13:35:27.954785+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797514525.jpg"}
+{"ts": "2026-12-17T13:35:30.899494+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T13:35:30.903912+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797514525", "source": "api", "blurry": true}
+{"ts": "2026-12-17T13:52:51.018926+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm1_0': 64.0, 'pm2_5': 75.9, 'pm4_0': 83.5, 'pm10': 87.3}; dispatching AI job (ts=1797515571)"}
+{"ts": "2026-12-17T13:52:52.694593+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T13:52:53.801822+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797515571.jpg"}
+{"ts": "2026-12-17T13:52:55.818098+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T13:52:55.822083+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797515571", "source": "api", "blurry": true}
+{"ts": "2026-12-17T13:57:57.060733+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm2_5': 26.2}; dispatching AI job (ts=1797515877)"}
+{"ts": "2026-12-17T13:57:58.727114+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T13:57:59.588177+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797515877.jpg"}
+{"ts": "2026-12-17T13:58:02.008990+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T13:58:02.012458+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797515877", "source": "api", "blurry": true}
+{"ts": "2026-12-17T13:58:02.060889+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "air alert {'pm2_5': 30.2} right after another AI job; no extra photo"}
+{"ts": "2026-12-17T14:06:20.028555+00:00", "level": "INFO", "logger": "__main__", "msg": "Starting BeeBreezy service for robot bee-01"}
+{"ts": "2026-12-17T14:06:22.823975+00:00", "level": "INFO", "logger": "backend.serial_iface", "msg": "Loading real serial module: beebreezy_bridge"}
+{"ts": "2026-12-17T14:06:22.827505+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Backend camera now uses http://127.0.0.1:8000/photo.jpg"}
+/home/ecobee/hth-bee-breezy/.venv/lib/python3.13/site-packages/google/cloud/firestore_v1/base_collection.py:304: UserWarning: Detected filter using positional arguments. Prefer using the 'filter' keyword argument instead.
+  return query.where(field_path, op_string, value)
+{"ts": "2026-12-17T14:06:22.842896+00:00", "level": "INFO", "logger": "__main__", "msg": "All components started"}
+{"ts": "2026-12-17T14:06:26.117143+00:00", "level": "INFO", "logger": "backend.heartbeat", "msg": "robot_online -> True (1.0s since reading)"}
+{"ts": "2026-12-17T14:06:27.206041+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: GET https://aiplatform.googleapis.com/v1beta1/publishers/google/models/gemini-3.8-flash \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T14:06:27.216512+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI model warmed up"}
+{"ts": "2026-12-17T14:17:59.233294+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'co2_ppm': 2258}; dispatching AI job (ts=1797517079)"}
+{"ts": "2026-12-17T14:18:01.100212+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T14:18:02.168409+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797517079.jpg"}
+{"ts": "2026-12-17T14:18:04.365349+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T14:18:04.401992+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797517079", "source": "api", "blurry": true}
+{"ts": "2026-12-17T14:22:29.271522+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'co2_ppm': 2139}; dispatching AI job (ts=1797517349)"}
+{"ts": "2026-12-17T14:22:30.932752+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T14:22:31.144402+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797517349.jpg"}
+{"ts": "2026-12-17T14:22:33.305859+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T14:22:33.310498+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797517349", "source": "api", "blurry": true}
+{"ts": "2026-12-17T14:25:34.613646+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 3GVHuc2MKXFcKh8s7zjy -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:25:34.728547+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ZVvVWNHUryUdq9rlMxEp -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:25:35.337614+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command fzpX9Vw54WUFSY48epAk -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:25:35.434697+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command xcbMS6NcEIsqU4jzJB7E -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:25:35.528279+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command UMB9oIRKZwFBK1m0RVNH -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:25:35.615891+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command n630oBX2pWaU4OTqKDFI -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:25:35.711808+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command KfM7jHxhnciRgzt86OpT -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:25:35.794776+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 6Iu0JGkEkkYCCBxpa4tH -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:25:36.071946+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 98S9tmffL5tG7PK29xA2 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:25:36.566073+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EAL5ODPKxL4DZbGBv9XH -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:28:58.687742+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Gl9rBDFDhEvmMvJZIfCE -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T14:28:58.809004+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command k92uwIAT9EKLsiup7brA -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:28:58.992264+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AdRnC3pianx9JZqW183d -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T14:28:59.119039+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wHnFEKvn5iVxNnNNbhb9 -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:28:59.228287+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EY8BFJpKK0EVjQwwGUcP -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T14:28:59.348179+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command op5gt58dQSFqWDIGn17I -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:28:59.474010+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 35mZkP9LZF64LnWEbnFt -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T14:28:59.574503+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command r3R3X9xxiUpZ8aKz9T47 -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:28:59.686898+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 32orupR77oM3L21bJ0he -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T14:28:59.822369+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command oNH7VqTVV2SBkCgbP93i -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:28:59.961152+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command H7vXy6pUsJkVoPRUeNA9 -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-17T14:29:00.042545+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command fgXUCw6YirnGjTzcDOus -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:00.206261+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command upfT84iaSdWlSgHbCFYf -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-17T14:29:00.329581+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command igKuekAf2SWHlcHNOFcu -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:00.413511+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command zYOOGssPC9wz21ZJ8pDt -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:29:00.549705+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AXYViud1PcvHkC7VwlYI -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:00.666734+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command liGATiBGpF4gbXuYLgpt -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:29:00.762155+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ht1QeoBQj1g2MzzaoML1 -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:00.869997+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command TwXPYuvvxzEYxM7jPahf -> expired", "message": "command older than 2s"}
+{"ts": "2026-12-17T14:29:00.997005+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Nygy6vNjptVSKib0W2oz -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:01.154735+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command q6uKHRLEsPM7wXsdOAeP -> expired", "message": "command older than 2s"}
+{"ts": "2026-12-17T14:29:01.313687+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command OWicSqvvE5XJKX14fPTq -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:01.477156+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command pRW9lG7wl339cWF5BwtK -> expired", "message": "command older than 2s"}
+{"ts": "2026-12-17T14:29:01.643414+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 6xGDk8xylDiS2Kql6Eyr -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:01.768995+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command egQBUjxFTD6ziyEK1qJp -> expired", "message": "command older than 2s"}
+{"ts": "2026-12-17T14:29:01.936599+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command tjJqB8N0e0gMq1AXQY5i -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:02.093045+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command yd8acATpaShuKto1jnDP -> expired", "message": "command older than 2s"}
+{"ts": "2026-12-17T14:29:02.332752+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command cXKokdZ02wSPNaienq1k -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:02.519515+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command RHm2MZ5V3ZpF39Z09YiP -> expired", "message": "command older than 2s"}
+{"ts": "2026-12-17T14:29:02.797825+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command vkDq3NQphFTMwDgjlyVx -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:02.998764+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command AXqcyHbV6mVOFNlTsdVE -> expired", "message": "command older than 2s"}
+{"ts": "2026-12-17T14:29:03.267319+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ErPep8kbGnMx26Gyz7IJ -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:04.049565+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command bv15DDpIegoEeZZdymax -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:29:04.203734+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command bgkn9CdE1NoxBgscJ82E -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:29:15.600942+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command CUAcH6yMeKXbT0enORmw -> done", "message": "resumed PATROL"}
+{"ts": "2026-12-17T14:29:16.362973+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command TB99etR9Mws53igB7WaE -> done", "message": "resumed PATROL"}
+{"ts": "2026-12-17T14:29:17.546164+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command QjoO8u05defYKFzYuFav -> done", "message": "resumed PATROL"}
+{"ts": "2026-12-17T14:30:08.359664+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm1_0': 33.7, 'pm2_5': 41.9, 'pm4_0': 47.5, 'pm10': 50.3}; dispatching AI job (ts=1797517808)"}
+{"ts": "2026-12-17T14:30:09.997642+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T14:30:10.616935+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797517808.jpg"}
+{"ts": "2026-12-17T14:30:13.176379+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T14:30:13.179675+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797517808", "source": "api", "blurry": true}
+{"ts": "2026-12-17T14:30:37.741752+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command zerAop9jIZN5YgdTm1Ed -> done", "message": "resumed PATROL"}
+{"ts": "2026-12-17T14:30:41.697722+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XYvcTVWNYX6hBJW5XH6f -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:30:45.173110+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 3mWP1oEj5I90ZUtP1yE0 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:30:45.343130+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FyhTHRQNUxre8PPlJOZI -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:30:46.474601+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command e1eAw4QjNKgfx6DjsZwY -> done", "message": "manual drive LEFT"}
+{"ts": "2026-12-17T14:30:46.655351+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command aGqzYcLVKovrxfTE4fmp -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:30:47.528378+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command MjCPEdWxVrsV1FDeQ7mp -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T14:30:47.587230+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command XRFzJMVKdoCI9GQFQEUo -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:30:48.830628+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command KD5v3Aeuu0jtRWtQMstu -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-17T14:30:48.922675+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command QTf3kniVMyjgGTBUuL7T -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:30:51.427096+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command abkcc1m5F6ls61WIr9pJ -> done", "message": "manual purify (fan=100)"}
+{"ts": "2026-12-17T14:30:52.367112+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "PURIFY detected; dispatching AI job (ts=1797517852, manual=True)"}
+{"ts": "2026-12-17T14:30:52.681338+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 86c8G23PqWh0GB0mldyx -> done", "message": "manual purify (fan=100)"}
+{"ts": "2026-12-17T14:30:54.010735+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T14:30:54.074680+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797517852.jpg"}
+{"ts": "2026-12-17T14:30:54.276007+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command P8zuyqS4iLMhsbqMawz7 -> done", "message": "manual purify (fan=100)"}
+{"ts": "2026-12-17T14:30:57.173322+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T14:30:57.177814+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797517852", "source": "api", "blurry": true}
+{"ts": "2026-12-17T14:30:57.925447+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command LrPONSr5ecZtBChI3by2 -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:31:04.245117+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command OIvj0tYvgvRvPkrtKNTI -> done", "message": "fan = 0"}
+{"ts": "2026-12-17T14:31:05.663878+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command xUawmANMtj0FRcfzJNdW -> done", "message": "manual purify (fan=100)"}
+{"ts": "2026-12-17T14:31:06.951184+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Ekplz3xcIoU5deJuEPzE -> done", "message": "fan = 0"}
+{"ts": "2026-12-17T14:31:08.789171+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command CjHVppkDLP5HD0RwYNxk -> done", "message": "fan = 0"}
+{"ts": "2026-12-17T14:32:49.046148+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command JUrp2EXuI2MVhP3ngL9G -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:32:49.202434+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command WkWwmgNUdIxj5NsicZda -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-17T14:32:49.289013+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command LzKXM1Q6xsoExGaOTkos -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:32:49.386854+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command EpMsbQLqqp2O1ZJa2K08 -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:32:49.461856+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command BlydZqjRswcoYL98FOTr -> done", "message": "manual drive RIGHT"}
+{"ts": "2026-12-17T14:32:49.534671+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command LW2LVC2D1aewsNOi6P1t -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:44:11.623320+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command MUeucDeaFav46oc61aro -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:44:11.748320+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command GtmLlb3oDGaT8mmnIogt -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:44:14.325729+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ztXh8gf6AGJpxZi7tk03 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:44:14.747509+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command z7V50C6b37r2EmFE8wR7 -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:44:18.248541+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command bmQ0kI8KRJ72wQwihlVO -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:44:18.478969+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command VUcr6lPGSSIkrcqmgtxw -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:44:18.611723+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command NCC5mjRkPbneqyimstGT -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:44:19.425959+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 22X3rqWqHCday6u24ME2 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:44:19.489413+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command pOa90ImJF4YxTcoypk2A -> done", "message": "stopped"}
+{"ts": "2026-12-17T14:47:58.548108+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "Air alert {'pm1_0': 134.1, 'pm2_5': 178.9, 'pm4_0': 210.8, 'pm10': 226.4}; dispatching AI job (ts=1797518878)"}
+{"ts": "2026-12-17T14:48:00.234131+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T14:48:01.782403+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797518878.jpg"}
+{"ts": "2026-12-17T14:48:03.734968+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T14:48:03.739122+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797518878", "source": "api", "blurry": true}
+{"ts": "2026-12-17T14:49:52.768008+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command UUiK0cRvEQoJkVA6eAD5 -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T14:49:53.250986+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command enbMNSnBiIr21VEVJoe4 -> done", "message": "stopped"}
+{"ts": "2026-12-17T15:10:43.718962+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FuUIGU10GJLs959oQVvz -> done", "message": "manual purify (fan=100)"}
+{"ts": "2026-12-17T15:10:43.787412+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "PURIFY detected; dispatching AI job (ts=1797520243, manual=True)"}
+{"ts": "2026-12-17T15:10:45.446219+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T15:10:45.673378+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797520243.jpg"}
+{"ts": "2026-12-17T15:10:49.306773+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T15:10:49.310523+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797520243", "source": "api", "blurry": true}
+{"ts": "2026-12-17T15:11:00.073857+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 51FHchxIx8WyUjiLqTP1 -> done", "message": "fan = 0"}
+{"ts": "2026-12-17T15:13:27.670288+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ltOaw1oJVcUelH7QcHJL -> done", "message": "manual purify (fan=100)"}
+{"ts": "2026-12-17T15:13:27.823069+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "PURIFY detected; dispatching AI job (ts=1797520407, manual=True)"}
+{"ts": "2026-12-17T15:13:29.489299+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T15:13:29.603038+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797520407.jpg"}
+{"ts": "2026-12-17T15:13:30.822459+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "air alert {'pm1_0': 46.5, 'pm2_5': 50.4, 'pm4_0': 52.1, 'pm10': 52.9} right after another AI job; no extra photo"}
+{"ts": "2026-12-17T15:13:31.264483+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 7EzUdGBUu534cBF3cU0r -> done", "message": "manual purify (fan=100)"}
+{"ts": "2026-12-17T15:13:32.533456+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T15:13:32.537426+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797520407", "source": "api", "blurry": true}
+{"ts": "2026-12-17T15:14:07.838572+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Air is bad (pm1 30.1>=25, pm2_5 32.8>=25): stopping to PURIFY"}
+{"ts": "2026-12-17T15:14:07.839461+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "PURIFY detected; dispatching AI job (ts=1797520447, manual=True)"}
+{"ts": "2026-12-17T15:14:07.840226+00:00", "level": "INFO", "logger": "backend.telemetry", "msg": "air alert {'pm1_0': 30.1, 'pm2_5': 32.8} right after another AI job; no extra photo"}
+{"ts": "2026-12-17T15:14:08.833665+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Air is bad (pm1 34.3>=25, pm2_5 37.3>=25): stopping to PURIFY"}
+{"ts": "2026-12-17T15:14:09.516930+00:00", "level": "INFO", "logger": "google_genai.models", "msg": "AFC is enabled with max remote calls: 10."}
+{"ts": "2026-12-17T15:14:09.623318+00:00", "level": "INFO", "logger": "backend.uploader", "msg": "Uploaded photo", "storage_path": "robots/bee-01/photos/1797520447.jpg"}
+{"ts": "2026-12-17T15:14:12.509029+00:00", "level": "INFO", "logger": "httpx2", "msg": "HTTP Request: POST https://aiplatform.googleapis.com/v1beta1/projects/hack-the-hive-season-16/locations/global/publishers/google/models/gemini-3.8-flash:generateContent \"HTTP/1.1 200 OK\""}
+{"ts": "2026-12-17T15:14:12.512688+00:00", "level": "INFO", "logger": "backend.ai_hook", "msg": "AI explanation written", "event_id": "purify-1797520447", "source": "api", "blurry": true}
+{"ts": "2026-12-17T15:14:28.839100+00:00", "level": "INFO", "logger": "beebreezy_bridge", "msg": "Air is clear again (20 s of purifying): back to PATROL"}
+{"ts": "2026-12-17T15:22:09.727368+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command yTDPUFATn6Nf0WHRg9wX -> done", "message": "stopped"}
+{"ts": "2026-12-17T15:49:28.910035+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ga6GKVfwobqeSn6KjOPq -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T15:49:29.164352+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command nCObVXiTb2cghpxZDWWB -> done", "message": "stopped"}
+{"ts": "2026-12-17T15:49:33.511675+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command 5bOrg7GCcTjwkaLbli2o -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T15:49:33.585742+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command wkfMCECTyIOvgFZ35IDp -> done", "message": "stopped"}
+{"ts": "2026-12-17T15:49:39.727151+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command GlBmDDxhQbrjCQPG3jMu -> done", "message": "manual drive FORWARD"}
+{"ts": "2026-12-17T15:49:40.600947+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command eT1CbrVOgHB9T54mnDlg -> done", "message": "stopped"}
+{"ts": "2026-12-17T15:49:41.005098+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command Z2C9JwUmHSabZfJllGS9 -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T15:49:41.250852+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command ZwZd6D4lIBt361RjHCvq -> done", "message": "stopped"}
+{"ts": "2026-12-17T15:49:42.491408+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command VRojT84e3zyogMlwYwLQ -> done", "message": "manual drive BACKWARD"}
+{"ts": "2026-12-17T15:49:42.669292+00:00", "level": "INFO", "logger": "backend.commands", "msg": "command FJ4VmJpxkAnARZd5GBPR -> done", "message": "stopped"}

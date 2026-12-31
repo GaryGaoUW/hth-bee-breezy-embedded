@@ -4,3 +4,15 @@ __pycache__/
 *.mp4
 .venv/
 vision/params.json
+
+# Secrets & local files
+.env
+*.env
+!.env.example
+service-account*.json
+*-key.json
+*credentials*.json
+*.log
+!logs/*.log
+.DS_Store
+

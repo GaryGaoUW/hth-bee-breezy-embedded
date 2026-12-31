@@ -1,6 +1,6 @@
 # Bee-Breezy
 
-An autonomous air-purifying robot built in 3 days on a **Raspberry Pi 4B** for ecobee's Hack the Hive hackathon.
+An autonomous air-purifying robot built in 2 days on a **Raspberry Pi 4B** for ecobee's Hack the Hive hackathon.
 
 <p align="center">
   <img src="docs/bee-breezy-hero.jpg" width="420" alt="Finished Bee-Breezy robot">
